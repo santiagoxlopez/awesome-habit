@@ -34,6 +34,7 @@
 - **Habit Tracker (HabitNow)** - Detailed scheduling and reminders for habits.
 - **Habit Challenge** - Customizable reminders and insights to help build and maintain habits.
 - **Remente - Self Improvement** - Integrates habit tracking with broader goals for personal growth.
+- **[New Year Resolution Tracker](https://play.google.com/store/apps/details?id=com.play3rs.habittracker&referrer=utm_source%3Dgithub%26utm_campaign%3Dawesome-habit)** - Daily check-offs from a home screen widget, rest days that keep a streak alive, and a yearly consistency calendar.
 
 ### Web
 
