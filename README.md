@@ -1,8 +1,10 @@
 # Awesome Habit  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+
 > A curated list of the best resources for habit tracking, including apps, books, and articles designed to help you build and maintain positive habits.
 
 ## Contents
+
 - [Apps](#apps)
   - [iOS](#ios)
   - [Android](#android)
@@ -18,9 +20,9 @@
 - **[Habitica](https://productivity.directory/habitica)** - Gamifies your habits with an RPG-like experience.
 - **[Streaks](https://productivity.directory/streaks)** - Helps maintain daily habits with a simple, effective interface.
 - **Productive - Habit Tracker** - Personalized habit management with detailed stats and goal setting.
-- **[Coach.me - Instant Coaching](https://productivity.directory/coach-me)** - Combines tracking with access to coaching for increased accountability.
-- **[Done](https://productivity.directory/done)** - Tracks habits daily, weekly, or monthly, adaptable for multiple times a day.
-- **[Tally](https://productivity.directory/tally)** - Extremely flexible tracking, suitable for any quantifiable habit.
+- **[Coach.me - Instant Coaching](https://productivity.directory/coach-me)** - Combines tracking with professional coaching.
+- **[Done](https://productivity.directory/done)** - Tracks habits daily, weekly, or monthly, adaptable to different goals.
+- **[Tally](https://productivity.directory/tally)** - Extremely flexible tracking, suitable for any quantitative goals.
 
 ### Android
 
@@ -39,6 +41,7 @@
 
 - **Habitify** - Minimalist tracker that works across all devices.
 - **TickTick** - Combines task management and habit tracking.
+- **[SleepCalcPro](https://sleepcalcpro.com/)** - Free sleep calculator for planning consistent bedtimes and wake times as a daily habit.
 
 ## Books
 
@@ -60,4 +63,3 @@
 ## Contribution
 
 Your contributions are always welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
-
